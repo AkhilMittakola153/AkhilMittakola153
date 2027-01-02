@@ -1,0 +1,45 @@
+name: Living banner
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"   # every 30 minutes
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/scene.py", ".github/workflows/scene.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: living-banner
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Render scene (time of day + weather + latest pushes)
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # change these to your own city
+          CITY: Hyderabad
+          LAT: "17.385"
+          LON: "78.4867"
+          TZ_NAME: Asia/Kolkata
+        run: python scripts/scene.py --out dist/scene.svg
+
+      # separate branch from the snake's "output" branch so they don't overwrite each other
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: scene
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
