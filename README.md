@@ -1,6 +1,8 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Akhil Mittakola</h1>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AkhilMittakola153/AkhilMittakola153/scene/scene.svg" alt="Akhil's desk: live time of day, weather and latest pushes" width="100%" />
+</p>
 
 ## 📌 About Me
 
@@ -24,7 +26,7 @@
 </p>
 
 <p align="center">
-  <img src="highlights.svg" alt="Highlights" width="100%" />
+  <img src="./assets/highlights.svg" alt="Highlights" width="100%" />
 </p>
 
 <p align="center">
@@ -36,7 +38,13 @@
 > ## Data & BI Stack
 
 <p align="center">
-  <img src="toolkit.svg" alt="Data and BI Toolkit" width="100%" />
+  <img src="./assets/toolkit.svg" alt="Data and BI Toolkit" width="100%" />
+</p>
+
+> ## Programming Languages
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,html,css&theme=dark" alt="Python, TypeScript, JavaScript, HTML, CSS" />
 </p>
 
 > ## Tools
@@ -52,7 +60,6 @@
 | 📉 [**customerchurn**](https://github.com/AkhilMittakola153/customerchurn) | Random Forest churn model on 7,043 Telco customers, **78% test accuracy**. `Python` `scikit-learn` |
 | 📚 [**AskMyDocs**](https://github.com/AkhilMittakola153/AskMyDocs) | RAG app: ask questions across PDF, DOCX and TXT files, get answers with citations. `Python` `Streamlit` `BM25` |
 | 💬 [**AI-Text-Assistant**](https://github.com/AkhilMittakola153/AI-Text-Assistant) | AI chat assistant on free LLMs via OpenRouter, with fallback and streaming. `Python` `Streamlit` |
-| 💬 [**F1 Race Predictor**](https://github.com/AkhilMittakola153/f1_race_predictor) | Predicts F1 race finishing order after qualifying. `Python` |
 | 📄 [**pdf**](https://github.com/AkhilMittakola153/pdf) | Free, mobile-friendly PDF and image toolkit that runs locally in the browser. `TypeScript` |
 
 ## 🔗 Connect with Me
@@ -71,4 +78,4 @@
   </picture>
 </p>
 
-<p align="center"><sub>Akhil Mittakola · styled with <a href="https://www.gitskins.com">GitSkins</a></sub></p>
+<p align="center"><sub>Akhil Mittakola · <a href="https://www.gitskins.com/templates/community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · styled with <a href="https://www.gitskins.com">GitSkins</a></sub></p>
