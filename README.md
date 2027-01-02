@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/highlights.svg" alt="Highlights" width="100%" />
+  <img src="./highlights.svg" alt="Highlights" width="100%" />
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@
 > ## Data & BI Stack
 
 <p align="center">
-  <img src="./assets/toolkit.svg" alt="Data and BI Toolkit" width="100%" />
+  <img src="./toolkit.svg" alt="Data and BI Toolkit" width="100%" />
 </p>
 
 > ## Programming Languages
